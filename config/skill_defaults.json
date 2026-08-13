@@ -1,0 +1,10 @@
+{
+  "_说明": "CAD设备插入技能 — 默认参数",
+  "cad": {
+    "prog_id": "GCAD.Application",
+    "target_layer": "EQUIP-安防"
+  },
+  "device_defaults": {
+    "scale": 1.0
+  }
+}
